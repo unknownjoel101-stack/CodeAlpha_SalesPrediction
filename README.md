@@ -124,7 +124,7 @@ Example output: `Predicted sales: 15.96 thousand units (about 15,964 units)`
 Python · Pandas · NumPy · Scikit-learn · Matplotlib · Seaborn · Joblib
 
 ## 👤 Author
-**<Joel Gaikwad>** — CodeAlpha Data Science Intern
+**<your name><Joel Gaiwkad>** — CodeAlpha Data Science Intern
 [LinkedIn](https://linkedin.com/in/<your-profile>) · [GitHub](https://github.com/unknownjoel101-stack)
 
 #CodeAlpha #DataScience #MachineLearning #SalesPrediction
