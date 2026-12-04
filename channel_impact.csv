@@ -1,0 +1,4 @@
+Channel,Sales_per_$1k,CI_low,CI_high,Significant
+TV,0.0458,0.042,0.0495,True
+Radio,0.1885,0.1672,0.2098,True
+Newspaper,-0.001,-0.0128,0.0118,False

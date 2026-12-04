@@ -1,0 +1,8 @@
+Model,CV_R2_mean,CV_R2_std,Test_R2,Test_MAE,Test_RMSE
+Polynomial deg 2 + Ridge,0.9788,0.0182,0.9878,0.4848,0.621
+Gradient Boosting,0.9721,0.0148,0.9855,0.5724,0.6766
+Random Forest,0.9648,0.0123,0.9802,0.6625,0.7911
+Linear + interactions,0.9566,0.0236,0.9751,0.6682,0.8872
+Linear (TV+Radio only),0.8824,0.0598,0.9006,1.4443,1.7714
+Linear (TV+Radio+Newspaper),0.88,0.0596,0.8994,1.4608,1.7816
+Baseline (mean),-0.0731,0.0868,-0.0048,4.9625,5.6315
